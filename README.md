@@ -172,7 +172,8 @@ Baza de date pornește fără conturi. Alege **„Cont nou”** (în terminal, o
 
 ---
 
-## 6. Surse și instrumente
-* Proiect realizat individual de **Cociș Daniel-Ștefan** (grupa 434Ba), în cadrul disciplinei PCLP3 – Proiect Python.
-* Valorile nutriționale: USDA FoodData Central și etichetele producătorilor (sursa fiecărui aliment este trecută în `alimente.json`).
-* La scrierea codului și a documentației s-a folosit asistență AI; codul a fost rulat, verificat și înțeles de autor.
+## 6. Autor, surse și instrumente
+* **Autor:** Cociș Daniel-Ștefan (grupa 434Ba), proiect individual în cadrul disciplinei PCLP3 – Proiect Python.
+* **Contribuția autorului:** ideea și cerințele aplicației (stabilite împreună cu coordonatorul), alegerea funcționalităților și a aspectului interfeței, selecția celor 56 de alimente, testarea aplicației pe Windows și organizarea depozitului Git (ramuri și pull requesturi).
+* **Valorile nutriționale:** USDA FoodData Central și etichetele producătorilor (sursa fiecărui aliment este trecută în `alimente.json`).
+* **Instrumente:** PyCharm, Git și GitHub, precum și un asistent AI, folosit la scrierea codului și a documentației pe baza cerințelor autorului. Detaliile sunt în `Documentatie_proiect.docx`.
